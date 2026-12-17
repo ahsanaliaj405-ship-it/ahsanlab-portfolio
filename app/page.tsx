@@ -1196,12 +1196,10 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-slate-800 py-6 px-4 text-center text-xs sm:text-sm text-slate-500 space-y-1">
-        <p>&copy; {new Date().getFullYear()} AhsanLab.dev — Built by Ahsan Ali.</p>
-        <p className="text-slate-400">{ADDRESS}</p>
+      <footer className="border-t border-slate-800 py-6 px-4 text-center text-xs sm:text-sm text-slate-300">
+        <p>&copy; 2026 AhsanLab.dev - Built by Ahsan Ali.</p>
+        <p className="mt-1 text-slate-400">{ADDRESS}</p>
       </footer>
-
-      {/* Floating WhatsApp Button (Bottom-Right Corner) */}
       <a
         href={whatsappUrl}
         target="_blank"
